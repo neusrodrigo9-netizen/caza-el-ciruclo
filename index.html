@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caza NCR</title>
+
+    <!-- Tipografía y estilos -->
+    <link rel="stylesheet" href="estilos.css">
+
+    <!-- Íconos Font Awesome -->
+    <script src="https://kit.fontawesome.com/a2e0e9f6d9.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <main>
+        <div id="contenedor">
+            <header>
+                <h1>🎯 Increíble juego de cazar el círculo</h1>
+                <h2>Demuestra tu rapidez y precisión antes de que el tiempo acabe</h2>
+            </header>
+
+            <section class="instrucciones">
+                <p><i class="fa-solid fa-arrow-right fa-xl" style="color:#00bfff;"></i> Usa la letra <span>P</span> para <span>pausar</span> y reanudar el juego</p>
+                <p><i class="fa-solid fa-arrow-right fa-xl" style="color:#00bfff;"></i> Usa la letra <span>R</span> para <span>reiniciar</span> el juego</p>
+                <p><i class="fa-solid fa-arrow-right fa-xl" style="color:#00bfff;"></i> Activa el <span>modo difícil</span> pulsando la letra <span>D</span></p>
+            </section>
+
+            <!-- Lienzo del juego -->
+            <div id="canvas-container"></div>
+        </div>
+    </main>
+
+    <!-- Scripts del juego -->
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/p5.min.js"></script>
+    <script src="sketch.js"></script>
+</body>
+
+</html>

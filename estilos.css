@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Helvetica', Arial, sans-serif;
+  background: linear-gradient(135deg, #001f3f, #0074D9);
+  color: #f0f8ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#contenedor {
+  background-color: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+  padding: 30px 40px;
+  backdrop-filter: blur(6px);
+  text-align: center;
+  transition: all 0.3s ease;
+  width: 450px;
+}
+
+#contenedor:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 35px rgba(0, 150, 255, 0.4);
+}
+
+h1, h2 {
+  font-weight: 700;
+  margin: 0.5em 0;
+}
+
+h1 {
+  font-size: 2rem;
+  color: #00bfff;
+  text-shadow: 0 0 8px rgba(0, 191, 255, 0.5);
+  animation: brilla 2s infinite;
+}
+
+h2 {
+  font-size: 1.2rem;
+  color: #b7e3ff;
+}
+
+.instrucciones {
+  margin-top: 15px;
+  text-align: left;
+  line-height: 1.6;
+}
+
+.instrucciones p {
+  font-size: 1rem;
+  color: #e6f7ff;
+  margin: 8px 0;
+}
+
+.instrucciones span {
+  color: #00bfff;
+  font-weight: bold;
+}
+
+#canvas-container {
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+  backdrop-filter: blur(6px);
+  text-align: center;
+  margin: 20px auto 0;
+  width: fit-content;
+  transition: all 0.3s ease;
+}
+
+#canvas-container:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 35px rgba(0, 150, 255, 0.4);
+}
+
+/* Canvas centrado dentro del contenedor */
+#canvas-container canvas {
+  display: block;
+  margin: 0 auto;
+  border-radius: 12px;
+  background-color: transparent; /* transparente para mostrar el contenedor */
+}
+
+/* Selección y animación */
+::selection {
+  background: #00bfff;
+  color: #001f3f;
+}
+
+@keyframes brilla {
+  0%, 100% { text-shadow: 0 0 10px #00bfff; }
+  50% { text-shadow: 0 0 25px #00ffff; }
+}
